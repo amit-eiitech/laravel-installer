@@ -6,8 +6,15 @@
   "authors": [
     {
       "name": "Amit Haldar",
-      "email": "amit.haldar@eiitechsolutions.com"
+      "email": "info@eiitechsolutions.com",
+      "homepage": "https://github.com/amit-eiitech",
+      "role": "Developer"
     }
+  ],
+  "keywords": [
+    "laravel",
+    "installer",
+    "installer-wizard"
   ],
   "autoload": {
     "psr-4": {

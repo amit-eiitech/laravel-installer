@@ -1,12 +1,14 @@
 # Laravel Installer
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/eii/laravel-installer.svg?style=flat-square)](https://packagist.org/packages/eii/laravel-installer)
-[![Total Downloads](https://img.shields.io/packagist/dt/eii/laravel-installer.svg?style=flat-square)](https://packagist.org/packages/eii/laravel-installer)
-[![PHP Version Requirement](https://img.shields.io/packagist/php-v/eii/laravel-installer.svg?style=flat-square)](https://packagist.org/packages/eii/laravel-installer)
-[![Laravel Version](https://img.shields.io/badge/laravel-%3E%3D%2010.0-red?style=flat-square)](https://packagist.org/packages/eii/laravel-installer)
-[![License](https://img.shields.io/packagist/l/eii/laravel-installer.svg?style=flat-square)](https://packagist.org/packages/eii/laravel-installer)
+![Laravel Installer](docs/images/laravel-installer-banner.png)
 
-![Laravel Installer](https://eiitechsolutions.com/storage/packages/laravel-installer/banner-1.jpg?v=2)
+[![Latest Version](https://img.shields.io/packagist/v/eii/laravel-installer?style=flat-square&color=blue)](https://packagist.org/packages/eii/laravel-installer)
+[![Total Downloads](https://img.shields.io/packagist/dt/eii/laravel-installer?style=flat-square&color=success)](https://packagist.org/packages/eii/laravel-installer)
+[![License](https://img.shields.io/packagist/l/eii/laravel-installer?style=flat-square)](https://packagist.org/packages/eii/laravel-installer)
+![PHP 8.2+](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel 11–13](https://img.shields.io/badge/Laravel-11--13-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Livewire 4](https://img.shields.io/badge/Livewire-4.x-FB70A9?style=flat-square)
+[![GitHub Stars](https://img.shields.io/github/stars/amit-eiitech/laravel-installer?style=flat-square)](https://github.com/amit-eiitech/laravel-installer)
 
 This package features a multi-step wizard designed for a seamless Laravel application installation. It offers an intuitive interface that guides users through server requirement checks, environment configuration, database setup, and the creation of an initial admin user, all using Livewire components.
 
@@ -14,12 +16,12 @@ By including the Laravel installer in your application, you can eliminate the ne
 
 ## Screenshots
 
-|                                                                                                                                     |                                                                                                                                     |
-| :---------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------: |
-| <img width="1200" alt="laravel-installer step-1" src="https://eiitechsolutions.com/storage/packages/laravel-installer/step-1.webp?v=2"> | <img width="1200" alt="laravel-installer step-2" src="https://eiitechsolutions.com/storage/packages/laravel-installer/step-2.webp?v=2"> |
-| <img width="1200" alt="laravel-installer step-3" src="https://eiitechsolutions.com/storage/packages/laravel-installer/step-3.webp?v=2"> | <img width="1200" alt="laravel-installer step-4" src="https://eiitechsolutions.com/storage/packages/laravel-installer/step-4.webp?v=2"> |
-| <img width="1200" alt="laravel-installer step-5" src="https://eiitechsolutions.com/storage/packages/laravel-installer/step-5.webp?v=2"> | <img width="1200" alt="laravel-installer step-6" src="https://eiitechsolutions.com/storage/packages/laravel-installer/step-6.webp?v=2"> |
-
+![Laravel Installer](docs/images/step-1.webp)
+![Laravel Installer](docs/images/step-2.webp)
+![Laravel Installer](docs/images/step-3.webp)
+![Laravel Installer](docs/images/step-4.webp)
+![Laravel Installer](docs/images/step-5.webp)
+![Laravel Installer](docs/images/step-6.webp)
 
 
 ## ✨ What's New in v2.0.1
@@ -197,11 +199,14 @@ We appreciate bug reports, feature requests, and code improvements.
 
 ## License
 
-This package is open-sourced software licensed under the MIT license.
+This package is open-sourced software licensed under the [MIT License](LICENSE).
 
-## Credits
+---
 
-Amit Haldar (Eii Tech Solutions https://eiitechsolutions.com)  
-Built with Laravel and Livewire
+<img src="https://github.com/amit-eiitech.png" alt="Alt text" width="56">
 
-If you find this package useful, consider starring the repository on GitHub!
+**Developed and maintained by [Amit Haldar](https://github.com/amit-eiitech)**
+
+From [Eii Tech Solutions](https://eiitechsolutions.com)
+
+If you find this package useful, consider giving it a ⭐ on [GitHub](https://github.com/amit-eiitech/laravel-installer)!

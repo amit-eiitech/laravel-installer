@@ -6,3 +6,4 @@ install-progress.json
 .phpunit.result.cache
 composer.lock
 package-lock.json
+LIVEWIRE_UPGRADE_PLAN.md
